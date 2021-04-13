@@ -1,1 +1,2 @@
-Welcome to the new-and-noteworthy wiki!
+# New and Noteworthy
+* [[Siderp|Novidades-no-Siderp]]
