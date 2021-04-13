@@ -1,2 +1,2 @@
 # New and Noteworthy
-* [[Siderp|Novidades-no-Siderp]]
+* [[Siderp|Siderp:-New-and-Noteworthy]]
